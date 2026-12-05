@@ -2,138 +2,183 @@ project,article,access,view_date,views
 de.wikipedia,Strava,desktop,2026-12-01,15
 de.wikipedia,Strava,desktop,2026-12-02,6
 de.wikipedia,Strava,desktop,2026-12-03,16
+de.wikipedia,Strava,desktop,2026-12-04,4
 de.wikipedia,Strava,mobile-app,2026-12-01,1
 de.wikipedia,Strava,mobile-app,2026-12-02,1
 de.wikipedia,Strava,mobile-app,2026-12-03,1
+de.wikipedia,Strava,mobile-app,2026-12-04,0
 de.wikipedia,Strava,mobile-web,2026-12-01,11
 de.wikipedia,Strava,mobile-web,2026-12-02,10
 de.wikipedia,Strava,mobile-web,2026-12-03,10
+de.wikipedia,Strava,mobile-web,2026-12-04,15
 en.wikipedia,Adidas_Runtastic,desktop,2026-12-01,4
 en.wikipedia,Adidas_Runtastic,desktop,2026-12-02,6
 en.wikipedia,Adidas_Runtastic,desktop,2026-12-03,6
+en.wikipedia,Adidas_Runtastic,desktop,2026-12-04,5
 en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-01,3
 en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-02,1
 en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-03,0
+en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-04,0
 en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-01,10
 en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-02,16
 en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-03,13
+en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-04,9
 en.wikipedia,Apple_Fitness,desktop,2026-12-01,10
 en.wikipedia,Apple_Fitness,desktop,2026-12-02,11
 en.wikipedia,Apple_Fitness,desktop,2026-12-03,11
+en.wikipedia,Apple_Fitness,desktop,2026-12-04,11
 en.wikipedia,Apple_Fitness,mobile-app,2026-12-01,1
 en.wikipedia,Apple_Fitness,mobile-app,2026-12-02,2
 en.wikipedia,Apple_Fitness,mobile-app,2026-12-03,2
+en.wikipedia,Apple_Fitness,mobile-app,2026-12-04,0
 en.wikipedia,Apple_Fitness,mobile-web,2026-12-01,10
 en.wikipedia,Apple_Fitness,mobile-web,2026-12-02,9
 en.wikipedia,Apple_Fitness,mobile-web,2026-12-03,10
+en.wikipedia,Apple_Fitness,mobile-web,2026-12-04,12
 en.wikipedia,Cycling,desktop,2026-12-01,169
 en.wikipedia,Cycling,desktop,2026-12-02,125
 en.wikipedia,Cycling,desktop,2026-12-03,133
+en.wikipedia,Cycling,desktop,2026-12-04,147
 en.wikipedia,Cycling,mobile-app,2026-12-01,0
 en.wikipedia,Cycling,mobile-app,2026-12-02,3
 en.wikipedia,Cycling,mobile-app,2026-12-03,3
+en.wikipedia,Cycling,mobile-app,2026-12-04,3
 en.wikipedia,Cycling,mobile-web,2026-12-01,80
 en.wikipedia,Cycling,mobile-web,2026-12-02,49
 en.wikipedia,Cycling,mobile-web,2026-12-03,50
+en.wikipedia,Cycling,mobile-web,2026-12-04,64
 en.wikipedia,Garmin,desktop,2026-12-01,202
 en.wikipedia,Garmin,desktop,2026-12-02,309
 en.wikipedia,Garmin,desktop,2026-12-03,218
+en.wikipedia,Garmin,desktop,2026-12-04,278
 en.wikipedia,Garmin,mobile-app,2026-12-01,13
 en.wikipedia,Garmin,mobile-app,2026-12-02,18
 en.wikipedia,Garmin,mobile-app,2026-12-03,10
+en.wikipedia,Garmin,mobile-app,2026-12-04,8
 en.wikipedia,Garmin,mobile-web,2026-12-01,226
 en.wikipedia,Garmin,mobile-web,2026-12-02,234
 en.wikipedia,Garmin,mobile-web,2026-12-03,208
+en.wikipedia,Garmin,mobile-web,2026-12-04,223
 en.wikipedia,Peloton Interactive,desktop,2026-12-01,60
 en.wikipedia,Peloton Interactive,desktop,2026-12-02,84
 en.wikipedia,Peloton Interactive,desktop,2026-12-03,54
+en.wikipedia,Peloton Interactive,desktop,2026-12-04,48
 en.wikipedia,Peloton Interactive,mobile-app,2026-12-01,5
 en.wikipedia,Peloton Interactive,mobile-app,2026-12-02,7
 en.wikipedia,Peloton Interactive,mobile-app,2026-12-03,5
+en.wikipedia,Peloton Interactive,mobile-app,2026-12-04,2
 en.wikipedia,Peloton Interactive,mobile-web,2026-12-01,66
 en.wikipedia,Peloton Interactive,mobile-web,2026-12-02,51
 en.wikipedia,Peloton Interactive,mobile-web,2026-12-03,46
+en.wikipedia,Peloton Interactive,mobile-web,2026-12-04,34
 en.wikipedia,RockMyRun,desktop,2026-12-01,1
 en.wikipedia,RockMyRun,desktop,2026-12-02,4
 en.wikipedia,RockMyRun,desktop,2026-12-03,1
+en.wikipedia,RockMyRun,desktop,2026-12-04,1
 en.wikipedia,RockMyRun,mobile-app,2026-12-01,1
 en.wikipedia,RockMyRun,mobile-app,2026-12-02,1
 en.wikipedia,RockMyRun,mobile-app,2026-12-03,0
+en.wikipedia,RockMyRun,mobile-app,2026-12-04,0
 en.wikipedia,RockMyRun,mobile-web,2026-12-01,0
 en.wikipedia,RockMyRun,mobile-web,2026-12-02,0
 en.wikipedia,RockMyRun,mobile-web,2026-12-03,0
+en.wikipedia,RockMyRun,mobile-web,2026-12-04,0
 en.wikipedia,Runkeeper,desktop,2026-12-01,2
 en.wikipedia,Runkeeper,desktop,2026-12-02,8
 en.wikipedia,Runkeeper,desktop,2026-12-03,5
+en.wikipedia,Runkeeper,desktop,2026-12-04,2
 en.wikipedia,Runkeeper,mobile-app,2026-12-01,0
 en.wikipedia,Runkeeper,mobile-app,2026-12-02,0
 en.wikipedia,Runkeeper,mobile-app,2026-12-03,1
+en.wikipedia,Runkeeper,mobile-app,2026-12-04,0
 en.wikipedia,Runkeeper,mobile-web,2026-12-01,5
 en.wikipedia,Runkeeper,mobile-web,2026-12-02,5
 en.wikipedia,Runkeeper,mobile-web,2026-12-03,4
+en.wikipedia,Runkeeper,mobile-web,2026-12-04,4
 en.wikipedia,Running,desktop,2026-12-01,257
 en.wikipedia,Running,desktop,2026-12-02,240
 en.wikipedia,Running,desktop,2026-12-03,242
+en.wikipedia,Running,desktop,2026-12-04,234
 en.wikipedia,Running,mobile-app,2026-12-01,8
 en.wikipedia,Running,mobile-app,2026-12-02,14
 en.wikipedia,Running,mobile-app,2026-12-03,11
+en.wikipedia,Running,mobile-app,2026-12-04,7
 en.wikipedia,Running,mobile-web,2026-12-01,116
 en.wikipedia,Running,mobile-web,2026-12-02,118
 en.wikipedia,Running,mobile-web,2026-12-03,128
+en.wikipedia,Running,mobile-web,2026-12-04,132
 en.wikipedia,Strava,desktop,2026-12-01,112
 en.wikipedia,Strava,desktop,2026-12-02,92
 en.wikipedia,Strava,desktop,2026-12-03,75
+en.wikipedia,Strava,desktop,2026-12-04,88
 en.wikipedia,Strava,mobile-app,2026-12-01,2
 en.wikipedia,Strava,mobile-app,2026-12-02,0
 en.wikipedia,Strava,mobile-app,2026-12-03,10
+en.wikipedia,Strava,mobile-app,2026-12-04,10
 en.wikipedia,Strava,mobile-web,2026-12-01,109
 en.wikipedia,Strava,mobile-web,2026-12-02,114
 en.wikipedia,Strava,mobile-web,2026-12-03,105
+en.wikipedia,Strava,mobile-web,2026-12-04,105
 en.wikipedia,Swimming,desktop,2026-12-01,309
 en.wikipedia,Swimming,desktop,2026-12-02,303
 en.wikipedia,Swimming,desktop,2026-12-03,285
+en.wikipedia,Swimming,desktop,2026-12-04,282
 en.wikipedia,Swimming,mobile-app,2026-12-01,3
 en.wikipedia,Swimming,mobile-app,2026-12-02,5
 en.wikipedia,Swimming,mobile-app,2026-12-03,8
+en.wikipedia,Swimming,mobile-app,2026-12-04,9
 en.wikipedia,Swimming,mobile-web,2026-12-01,85
 en.wikipedia,Swimming,mobile-web,2026-12-02,102
 en.wikipedia,Swimming,mobile-web,2026-12-03,105
+en.wikipedia,Swimming,mobile-web,2026-12-04,89
 en.wikipedia,Whoop (company),desktop,2026-12-01,179
 en.wikipedia,Whoop (company),desktop,2026-12-02,138
 en.wikipedia,Whoop (company),desktop,2026-12-03,94
+en.wikipedia,Whoop (company),desktop,2026-12-04,147
 en.wikipedia,Whoop (company),mobile-app,2026-12-01,10
 en.wikipedia,Whoop (company),mobile-app,2026-12-02,6
 en.wikipedia,Whoop (company),mobile-app,2026-12-03,9
+en.wikipedia,Whoop (company),mobile-app,2026-12-04,10
 en.wikipedia,Whoop (company),mobile-web,2026-12-01,292
 en.wikipedia,Whoop (company),mobile-web,2026-12-02,152
 en.wikipedia,Whoop (company),mobile-web,2026-12-03,137
+en.wikipedia,Whoop (company),mobile-web,2026-12-04,322
 es.wikipedia,Strava,desktop,2026-12-01,7
 es.wikipedia,Strava,desktop,2026-12-02,1
 es.wikipedia,Strava,desktop,2026-12-03,3
+es.wikipedia,Strava,desktop,2026-12-04,6
 es.wikipedia,Strava,mobile-app,2026-12-01,0
 es.wikipedia,Strava,mobile-app,2026-12-02,0
 es.wikipedia,Strava,mobile-app,2026-12-03,0
+es.wikipedia,Strava,mobile-app,2026-12-04,0
 es.wikipedia,Strava,mobile-web,2026-12-01,10
 es.wikipedia,Strava,mobile-web,2026-12-02,10
 es.wikipedia,Strava,mobile-web,2026-12-03,10
+es.wikipedia,Strava,mobile-web,2026-12-04,6
 fr.wikipedia,Strava,desktop,2026-12-01,22
 fr.wikipedia,Strava,desktop,2026-12-02,28
 fr.wikipedia,Strava,desktop,2026-12-03,16
+fr.wikipedia,Strava,desktop,2026-12-04,8
 fr.wikipedia,Strava,mobile-app,2026-12-01,0
 fr.wikipedia,Strava,mobile-app,2026-12-02,3
 fr.wikipedia,Strava,mobile-app,2026-12-03,2
+fr.wikipedia,Strava,mobile-app,2026-12-04,0
 fr.wikipedia,Strava,mobile-web,2026-12-01,20
 fr.wikipedia,Strava,mobile-web,2026-12-02,15
 fr.wikipedia,Strava,mobile-web,2026-12-03,8
+fr.wikipedia,Strava,mobile-web,2026-12-04,6
 it.wikipedia,Strava,desktop,2026-12-01,3
 it.wikipedia,Strava,desktop,2026-12-02,12
 it.wikipedia,Strava,desktop,2026-12-03,7
+it.wikipedia,Strava,desktop,2026-12-04,0
 it.wikipedia,Strava,mobile-app,2026-12-01,0
 it.wikipedia,Strava,mobile-app,2026-12-02,0
 it.wikipedia,Strava,mobile-app,2026-12-03,1
+it.wikipedia,Strava,mobile-app,2026-12-04,1
 it.wikipedia,Strava,mobile-web,2026-12-01,1
 it.wikipedia,Strava,mobile-web,2026-12-02,3
 it.wikipedia,Strava,mobile-web,2026-12-03,2
+it.wikipedia,Strava,mobile-web,2026-12-04,3
 vi.wikipedia,Strava,desktop,2026-12-01,1
 vi.wikipedia,Strava,desktop,2026-12-02,0
 vi.wikipedia,Strava,desktop,2026-12-03,1
