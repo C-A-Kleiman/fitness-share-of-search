@@ -26,6 +26,7 @@ de.wikipedia,Strava,desktop,2026-12-24,5
 de.wikipedia,Strava,desktop,2026-12-25,6
 de.wikipedia,Strava,desktop,2026-12-26,9
 de.wikipedia,Strava,desktop,2026-12-27,13
+de.wikipedia,Strava,desktop,2026-12-28,39
 de.wikipedia,Strava,mobile-app,2026-12-01,1
 de.wikipedia,Strava,mobile-app,2026-12-02,1
 de.wikipedia,Strava,mobile-app,2026-12-03,1
@@ -53,6 +54,7 @@ de.wikipedia,Strava,mobile-app,2026-12-24,3
 de.wikipedia,Strava,mobile-app,2026-12-25,2
 de.wikipedia,Strava,mobile-app,2026-12-26,3
 de.wikipedia,Strava,mobile-app,2026-12-27,5
+de.wikipedia,Strava,mobile-app,2026-12-28,5
 de.wikipedia,Strava,mobile-web,2026-12-01,11
 de.wikipedia,Strava,mobile-web,2026-12-02,10
 de.wikipedia,Strava,mobile-web,2026-12-03,10
@@ -80,6 +82,7 @@ de.wikipedia,Strava,mobile-web,2026-12-24,11
 de.wikipedia,Strava,mobile-web,2026-12-25,17
 de.wikipedia,Strava,mobile-web,2026-12-26,21
 de.wikipedia,Strava,mobile-web,2026-12-27,39
+de.wikipedia,Strava,mobile-web,2026-12-28,56
 en.wikipedia,Adidas_Runtastic,desktop,2026-12-01,4
 en.wikipedia,Adidas_Runtastic,desktop,2026-12-02,6
 en.wikipedia,Adidas_Runtastic,desktop,2026-12-03,6
@@ -107,6 +110,7 @@ en.wikipedia,Adidas_Runtastic,desktop,2026-12-24,11
 en.wikipedia,Adidas_Runtastic,desktop,2026-12-25,8
 en.wikipedia,Adidas_Runtastic,desktop,2026-12-26,4
 en.wikipedia,Adidas_Runtastic,desktop,2026-12-27,9
+en.wikipedia,Adidas_Runtastic,desktop,2026-12-28,5
 en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-01,3
 en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-02,1
 en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-03,0
@@ -134,6 +138,7 @@ en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-24,0
 en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-25,0
 en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-26,1
 en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-27,0
+en.wikipedia,Adidas_Runtastic,mobile-app,2026-12-28,0
 en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-01,10
 en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-02,16
 en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-03,13
@@ -161,6 +166,7 @@ en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-24,10
 en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-25,11
 en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-26,10
 en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-27,14
+en.wikipedia,Adidas_Runtastic,mobile-web,2026-12-28,6
 en.wikipedia,Apple_Fitness,desktop,2026-12-01,10
 en.wikipedia,Apple_Fitness,desktop,2026-12-02,11
 en.wikipedia,Apple_Fitness,desktop,2026-12-03,11
@@ -188,6 +194,7 @@ en.wikipedia,Apple_Fitness,desktop,2026-12-24,12
 en.wikipedia,Apple_Fitness,desktop,2026-12-25,21
 en.wikipedia,Apple_Fitness,desktop,2026-12-26,10
 en.wikipedia,Apple_Fitness,desktop,2026-12-27,5
+en.wikipedia,Apple_Fitness,desktop,2026-12-28,11
 en.wikipedia,Apple_Fitness,mobile-app,2026-12-01,1
 en.wikipedia,Apple_Fitness,mobile-app,2026-12-02,2
 en.wikipedia,Apple_Fitness,mobile-app,2026-12-03,2
@@ -215,6 +222,7 @@ en.wikipedia,Apple_Fitness,mobile-app,2026-12-24,0
 en.wikipedia,Apple_Fitness,mobile-app,2026-12-25,0
 en.wikipedia,Apple_Fitness,mobile-app,2026-12-26,0
 en.wikipedia,Apple_Fitness,mobile-app,2026-12-27,0
+en.wikipedia,Apple_Fitness,mobile-app,2026-12-28,1
 en.wikipedia,Apple_Fitness,mobile-web,2026-12-01,10
 en.wikipedia,Apple_Fitness,mobile-web,2026-12-02,9
 en.wikipedia,Apple_Fitness,mobile-web,2026-12-03,10
@@ -242,6 +250,7 @@ en.wikipedia,Apple_Fitness,mobile-web,2026-12-24,9
 en.wikipedia,Apple_Fitness,mobile-web,2026-12-25,15
 en.wikipedia,Apple_Fitness,mobile-web,2026-12-26,10
 en.wikipedia,Apple_Fitness,mobile-web,2026-12-27,10
+en.wikipedia,Apple_Fitness,mobile-web,2026-12-28,10
 en.wikipedia,Cycling,desktop,2026-12-01,169
 en.wikipedia,Cycling,desktop,2026-12-02,125
 en.wikipedia,Cycling,desktop,2026-12-03,133
@@ -269,6 +278,7 @@ en.wikipedia,Cycling,desktop,2026-12-24,245
 en.wikipedia,Cycling,desktop,2026-12-25,151
 en.wikipedia,Cycling,desktop,2026-12-26,163
 en.wikipedia,Cycling,desktop,2026-12-27,138
+en.wikipedia,Cycling,desktop,2026-12-28,141
 en.wikipedia,Cycling,mobile-app,2026-12-01,0
 en.wikipedia,Cycling,mobile-app,2026-12-02,3
 en.wikipedia,Cycling,mobile-app,2026-12-03,3
@@ -296,6 +306,7 @@ en.wikipedia,Cycling,mobile-app,2026-12-24,2
 en.wikipedia,Cycling,mobile-app,2026-12-25,2
 en.wikipedia,Cycling,mobile-app,2026-12-26,7
 en.wikipedia,Cycling,mobile-app,2026-12-27,2
+en.wikipedia,Cycling,mobile-app,2026-12-28,4
 en.wikipedia,Cycling,mobile-web,2026-12-01,80
 en.wikipedia,Cycling,mobile-web,2026-12-02,49
 en.wikipedia,Cycling,mobile-web,2026-12-03,50
@@ -323,6 +334,7 @@ en.wikipedia,Cycling,mobile-web,2026-12-24,58
 en.wikipedia,Cycling,mobile-web,2026-12-25,56
 en.wikipedia,Cycling,mobile-web,2026-12-26,65
 en.wikipedia,Cycling,mobile-web,2026-12-27,69
+en.wikipedia,Cycling,mobile-web,2026-12-28,65
 en.wikipedia,Garmin,desktop,2026-12-01,202
 en.wikipedia,Garmin,desktop,2026-12-02,309
 en.wikipedia,Garmin,desktop,2026-12-03,218
@@ -350,6 +362,7 @@ en.wikipedia,Garmin,desktop,2026-12-24,155
 en.wikipedia,Garmin,desktop,2026-12-25,108
 en.wikipedia,Garmin,desktop,2026-12-26,112
 en.wikipedia,Garmin,desktop,2026-12-27,101
+en.wikipedia,Garmin,desktop,2026-12-28,129
 en.wikipedia,Garmin,mobile-app,2026-12-01,13
 en.wikipedia,Garmin,mobile-app,2026-12-02,18
 en.wikipedia,Garmin,mobile-app,2026-12-03,10
@@ -377,6 +390,7 @@ en.wikipedia,Garmin,mobile-app,2026-12-24,22
 en.wikipedia,Garmin,mobile-app,2026-12-25,29
 en.wikipedia,Garmin,mobile-app,2026-12-26,42
 en.wikipedia,Garmin,mobile-app,2026-12-27,29
+en.wikipedia,Garmin,mobile-app,2026-12-28,19
 en.wikipedia,Garmin,mobile-web,2026-12-01,226
 en.wikipedia,Garmin,mobile-web,2026-12-02,234
 en.wikipedia,Garmin,mobile-web,2026-12-03,208
@@ -404,6 +418,7 @@ en.wikipedia,Garmin,mobile-web,2026-12-24,232
 en.wikipedia,Garmin,mobile-web,2026-12-25,292
 en.wikipedia,Garmin,mobile-web,2026-12-26,333
 en.wikipedia,Garmin,mobile-web,2026-12-27,311
+en.wikipedia,Garmin,mobile-web,2026-12-28,241
 en.wikipedia,Peloton Interactive,desktop,2026-12-01,60
 en.wikipedia,Peloton Interactive,desktop,2026-12-02,84
 en.wikipedia,Peloton Interactive,desktop,2026-12-03,54
@@ -431,6 +446,7 @@ en.wikipedia,Peloton Interactive,desktop,2026-12-24,37
 en.wikipedia,Peloton Interactive,desktop,2026-12-25,37
 en.wikipedia,Peloton Interactive,desktop,2026-12-26,36
 en.wikipedia,Peloton Interactive,desktop,2026-12-27,46
+en.wikipedia,Peloton Interactive,desktop,2026-12-28,66
 en.wikipedia,Peloton Interactive,mobile-app,2026-12-01,5
 en.wikipedia,Peloton Interactive,mobile-app,2026-12-02,7
 en.wikipedia,Peloton Interactive,mobile-app,2026-12-03,5
@@ -458,6 +474,7 @@ en.wikipedia,Peloton Interactive,mobile-app,2026-12-24,7
 en.wikipedia,Peloton Interactive,mobile-app,2026-12-25,8
 en.wikipedia,Peloton Interactive,mobile-app,2026-12-26,11
 en.wikipedia,Peloton Interactive,mobile-app,2026-12-27,3
+en.wikipedia,Peloton Interactive,mobile-app,2026-12-28,5
 en.wikipedia,Peloton Interactive,mobile-web,2026-12-01,66
 en.wikipedia,Peloton Interactive,mobile-web,2026-12-02,51
 en.wikipedia,Peloton Interactive,mobile-web,2026-12-03,46
@@ -485,6 +502,7 @@ en.wikipedia,Peloton Interactive,mobile-web,2026-12-24,65
 en.wikipedia,Peloton Interactive,mobile-web,2026-12-25,66
 en.wikipedia,Peloton Interactive,mobile-web,2026-12-26,54
 en.wikipedia,Peloton Interactive,mobile-web,2026-12-27,110
+en.wikipedia,Peloton Interactive,mobile-web,2026-12-28,65
 en.wikipedia,RockMyRun,desktop,2026-12-01,1
 en.wikipedia,RockMyRun,desktop,2026-12-02,4
 en.wikipedia,RockMyRun,desktop,2026-12-03,1
@@ -512,6 +530,7 @@ en.wikipedia,RockMyRun,desktop,2026-12-24,1
 en.wikipedia,RockMyRun,desktop,2026-12-25,1
 en.wikipedia,RockMyRun,desktop,2026-12-26,0
 en.wikipedia,RockMyRun,desktop,2026-12-27,1
+en.wikipedia,RockMyRun,desktop,2026-12-28,1
 en.wikipedia,RockMyRun,mobile-app,2026-12-01,1
 en.wikipedia,RockMyRun,mobile-app,2026-12-02,1
 en.wikipedia,RockMyRun,mobile-app,2026-12-03,0
@@ -539,6 +558,7 @@ en.wikipedia,RockMyRun,mobile-app,2026-12-24,0
 en.wikipedia,RockMyRun,mobile-app,2026-12-25,0
 en.wikipedia,RockMyRun,mobile-app,2026-12-26,0
 en.wikipedia,RockMyRun,mobile-app,2026-12-27,0
+en.wikipedia,RockMyRun,mobile-app,2026-12-28,0
 en.wikipedia,RockMyRun,mobile-web,2026-12-01,0
 en.wikipedia,RockMyRun,mobile-web,2026-12-02,0
 en.wikipedia,RockMyRun,mobile-web,2026-12-03,0
@@ -566,6 +586,7 @@ en.wikipedia,RockMyRun,mobile-web,2026-12-24,1
 en.wikipedia,RockMyRun,mobile-web,2026-12-25,0
 en.wikipedia,RockMyRun,mobile-web,2026-12-26,0
 en.wikipedia,RockMyRun,mobile-web,2026-12-27,0
+en.wikipedia,RockMyRun,mobile-web,2026-12-28,2
 en.wikipedia,Runkeeper,desktop,2026-12-01,2
 en.wikipedia,Runkeeper,desktop,2026-12-02,8
 en.wikipedia,Runkeeper,desktop,2026-12-03,5
@@ -593,6 +614,7 @@ en.wikipedia,Runkeeper,desktop,2026-12-24,1
 en.wikipedia,Runkeeper,desktop,2026-12-25,2
 en.wikipedia,Runkeeper,desktop,2026-12-26,1
 en.wikipedia,Runkeeper,desktop,2026-12-27,5
+en.wikipedia,Runkeeper,desktop,2026-12-28,4
 en.wikipedia,Runkeeper,mobile-app,2026-12-01,0
 en.wikipedia,Runkeeper,mobile-app,2026-12-02,0
 en.wikipedia,Runkeeper,mobile-app,2026-12-03,1
@@ -620,6 +642,7 @@ en.wikipedia,Runkeeper,mobile-app,2026-12-24,2
 en.wikipedia,Runkeeper,mobile-app,2026-12-25,0
 en.wikipedia,Runkeeper,mobile-app,2026-12-26,1
 en.wikipedia,Runkeeper,mobile-app,2026-12-27,0
+en.wikipedia,Runkeeper,mobile-app,2026-12-28,0
 en.wikipedia,Runkeeper,mobile-web,2026-12-01,5
 en.wikipedia,Runkeeper,mobile-web,2026-12-02,5
 en.wikipedia,Runkeeper,mobile-web,2026-12-03,4
@@ -647,6 +670,7 @@ en.wikipedia,Runkeeper,mobile-web,2026-12-24,5
 en.wikipedia,Runkeeper,mobile-web,2026-12-25,4
 en.wikipedia,Runkeeper,mobile-web,2026-12-26,5
 en.wikipedia,Runkeeper,mobile-web,2026-12-27,3
+en.wikipedia,Runkeeper,mobile-web,2026-12-28,5
 en.wikipedia,Running,desktop,2026-12-01,257
 en.wikipedia,Running,desktop,2026-12-02,240
 en.wikipedia,Running,desktop,2026-12-03,242
@@ -674,6 +698,7 @@ en.wikipedia,Running,desktop,2026-12-24,360
 en.wikipedia,Running,desktop,2026-12-25,166
 en.wikipedia,Running,desktop,2026-12-26,191
 en.wikipedia,Running,desktop,2026-12-27,202
+en.wikipedia,Running,desktop,2026-12-28,198
 en.wikipedia,Running,mobile-app,2026-12-01,8
 en.wikipedia,Running,mobile-app,2026-12-02,14
 en.wikipedia,Running,mobile-app,2026-12-03,11
@@ -701,6 +726,7 @@ en.wikipedia,Running,mobile-app,2026-12-24,5
 en.wikipedia,Running,mobile-app,2026-12-25,13
 en.wikipedia,Running,mobile-app,2026-12-26,6
 en.wikipedia,Running,mobile-app,2026-12-27,13
+en.wikipedia,Running,mobile-app,2026-12-28,9
 en.wikipedia,Running,mobile-web,2026-12-01,116
 en.wikipedia,Running,mobile-web,2026-12-02,118
 en.wikipedia,Running,mobile-web,2026-12-03,128
@@ -728,6 +754,7 @@ en.wikipedia,Running,mobile-web,2026-12-24,109
 en.wikipedia,Running,mobile-web,2026-12-25,122
 en.wikipedia,Running,mobile-web,2026-12-26,102
 en.wikipedia,Running,mobile-web,2026-12-27,113
+en.wikipedia,Running,mobile-web,2026-12-28,102
 en.wikipedia,Strava,desktop,2026-12-01,112
 en.wikipedia,Strava,desktop,2026-12-02,92
 en.wikipedia,Strava,desktop,2026-12-03,75
@@ -755,6 +782,7 @@ en.wikipedia,Strava,desktop,2026-12-24,58
 en.wikipedia,Strava,desktop,2026-12-25,55
 en.wikipedia,Strava,desktop,2026-12-26,77
 en.wikipedia,Strava,desktop,2026-12-27,60
+en.wikipedia,Strava,desktop,2026-12-28,102
 en.wikipedia,Strava,mobile-app,2026-12-01,2
 en.wikipedia,Strava,mobile-app,2026-12-02,0
 en.wikipedia,Strava,mobile-app,2026-12-03,10
@@ -782,6 +810,7 @@ en.wikipedia,Strava,mobile-app,2026-12-24,12
 en.wikipedia,Strava,mobile-app,2026-12-25,14
 en.wikipedia,Strava,mobile-app,2026-12-26,5
 en.wikipedia,Strava,mobile-app,2026-12-27,11
+en.wikipedia,Strava,mobile-app,2026-12-28,10
 en.wikipedia,Strava,mobile-web,2026-12-01,109
 en.wikipedia,Strava,mobile-web,2026-12-02,114
 en.wikipedia,Strava,mobile-web,2026-12-03,105
@@ -809,6 +838,7 @@ en.wikipedia,Strava,mobile-web,2026-12-24,95
 en.wikipedia,Strava,mobile-web,2026-12-25,104
 en.wikipedia,Strava,mobile-web,2026-12-26,124
 en.wikipedia,Strava,mobile-web,2026-12-27,136
+en.wikipedia,Strava,mobile-web,2026-12-28,137
 en.wikipedia,Swimming,desktop,2026-12-01,309
 en.wikipedia,Swimming,desktop,2026-12-02,303
 en.wikipedia,Swimming,desktop,2026-12-03,285
@@ -836,6 +866,7 @@ en.wikipedia,Swimming,desktop,2026-12-24,382
 en.wikipedia,Swimming,desktop,2026-12-25,184
 en.wikipedia,Swimming,desktop,2026-12-26,164
 en.wikipedia,Swimming,desktop,2026-12-27,231
+en.wikipedia,Swimming,desktop,2026-12-28,161
 en.wikipedia,Swimming,mobile-app,2026-12-01,3
 en.wikipedia,Swimming,mobile-app,2026-12-02,5
 en.wikipedia,Swimming,mobile-app,2026-12-03,8
@@ -863,6 +894,7 @@ en.wikipedia,Swimming,mobile-app,2026-12-24,7
 en.wikipedia,Swimming,mobile-app,2026-12-25,3
 en.wikipedia,Swimming,mobile-app,2026-12-26,2
 en.wikipedia,Swimming,mobile-app,2026-12-27,7
+en.wikipedia,Swimming,mobile-app,2026-12-28,4
 en.wikipedia,Swimming,mobile-web,2026-12-01,85
 en.wikipedia,Swimming,mobile-web,2026-12-02,102
 en.wikipedia,Swimming,mobile-web,2026-12-03,105
@@ -890,6 +922,7 @@ en.wikipedia,Swimming,mobile-web,2026-12-24,68
 en.wikipedia,Swimming,mobile-web,2026-12-25,81
 en.wikipedia,Swimming,mobile-web,2026-12-26,127
 en.wikipedia,Swimming,mobile-web,2026-12-27,75
+en.wikipedia,Swimming,mobile-web,2026-12-28,71
 en.wikipedia,Whoop (company),desktop,2026-12-01,179
 en.wikipedia,Whoop (company),desktop,2026-12-02,138
 en.wikipedia,Whoop (company),desktop,2026-12-03,94
@@ -917,6 +950,7 @@ en.wikipedia,Whoop (company),desktop,2026-12-24,90
 en.wikipedia,Whoop (company),desktop,2026-12-25,64
 en.wikipedia,Whoop (company),desktop,2026-12-26,83
 en.wikipedia,Whoop (company),desktop,2026-12-27,54
+en.wikipedia,Whoop (company),desktop,2026-12-28,77
 en.wikipedia,Whoop (company),mobile-app,2026-12-01,10
 en.wikipedia,Whoop (company),mobile-app,2026-12-02,6
 en.wikipedia,Whoop (company),mobile-app,2026-12-03,9
@@ -944,6 +978,7 @@ en.wikipedia,Whoop (company),mobile-app,2026-12-24,2
 en.wikipedia,Whoop (company),mobile-app,2026-12-25,9
 en.wikipedia,Whoop (company),mobile-app,2026-12-26,25
 en.wikipedia,Whoop (company),mobile-app,2026-12-27,9
+en.wikipedia,Whoop (company),mobile-app,2026-12-28,5
 en.wikipedia,Whoop (company),mobile-web,2026-12-01,292
 en.wikipedia,Whoop (company),mobile-web,2026-12-02,152
 en.wikipedia,Whoop (company),mobile-web,2026-12-03,137
@@ -971,6 +1006,7 @@ en.wikipedia,Whoop (company),mobile-web,2026-12-24,93
 en.wikipedia,Whoop (company),mobile-web,2026-12-25,121
 en.wikipedia,Whoop (company),mobile-web,2026-12-26,273
 en.wikipedia,Whoop (company),mobile-web,2026-12-27,134
+en.wikipedia,Whoop (company),mobile-web,2026-12-28,100
 es.wikipedia,Strava,desktop,2026-12-01,7
 es.wikipedia,Strava,desktop,2026-12-02,1
 es.wikipedia,Strava,desktop,2026-12-03,3
@@ -998,6 +1034,7 @@ es.wikipedia,Strava,desktop,2026-12-24,0
 es.wikipedia,Strava,desktop,2026-12-25,0
 es.wikipedia,Strava,desktop,2026-12-26,2
 es.wikipedia,Strava,desktop,2026-12-27,0
+es.wikipedia,Strava,desktop,2026-12-28,3
 es.wikipedia,Strava,mobile-app,2026-12-01,0
 es.wikipedia,Strava,mobile-app,2026-12-02,0
 es.wikipedia,Strava,mobile-app,2026-12-03,0
@@ -1025,6 +1062,7 @@ es.wikipedia,Strava,mobile-app,2026-12-24,0
 es.wikipedia,Strava,mobile-app,2026-12-25,0
 es.wikipedia,Strava,mobile-app,2026-12-26,0
 es.wikipedia,Strava,mobile-app,2026-12-27,0
+es.wikipedia,Strava,mobile-app,2026-12-28,0
 es.wikipedia,Strava,mobile-web,2026-12-01,10
 es.wikipedia,Strava,mobile-web,2026-12-02,10
 es.wikipedia,Strava,mobile-web,2026-12-03,10
@@ -1052,6 +1090,7 @@ es.wikipedia,Strava,mobile-web,2026-12-24,5
 es.wikipedia,Strava,mobile-web,2026-12-25,4
 es.wikipedia,Strava,mobile-web,2026-12-26,4
 es.wikipedia,Strava,mobile-web,2026-12-27,7
+es.wikipedia,Strava,mobile-web,2026-12-28,3
 fr.wikipedia,Strava,desktop,2026-12-01,22
 fr.wikipedia,Strava,desktop,2026-12-02,28
 fr.wikipedia,Strava,desktop,2026-12-03,16
@@ -1079,6 +1118,7 @@ fr.wikipedia,Strava,desktop,2026-12-24,4
 fr.wikipedia,Strava,desktop,2026-12-25,8
 fr.wikipedia,Strava,desktop,2026-12-26,8
 fr.wikipedia,Strava,desktop,2026-12-27,20
+fr.wikipedia,Strava,desktop,2026-12-28,23
 fr.wikipedia,Strava,mobile-app,2026-12-01,0
 fr.wikipedia,Strava,mobile-app,2026-12-02,3
 fr.wikipedia,Strava,mobile-app,2026-12-03,2
@@ -1106,6 +1146,7 @@ fr.wikipedia,Strava,mobile-app,2026-12-24,0
 fr.wikipedia,Strava,mobile-app,2026-12-25,0
 fr.wikipedia,Strava,mobile-app,2026-12-26,3
 fr.wikipedia,Strava,mobile-app,2026-12-27,6
+fr.wikipedia,Strava,mobile-app,2026-12-28,7
 fr.wikipedia,Strava,mobile-web,2026-12-01,20
 fr.wikipedia,Strava,mobile-web,2026-12-02,15
 fr.wikipedia,Strava,mobile-web,2026-12-03,8
@@ -1133,6 +1174,7 @@ fr.wikipedia,Strava,mobile-web,2026-12-24,10
 fr.wikipedia,Strava,mobile-web,2026-12-25,14
 fr.wikipedia,Strava,mobile-web,2026-12-26,18
 fr.wikipedia,Strava,mobile-web,2026-12-27,71
+fr.wikipedia,Strava,mobile-web,2026-12-28,56
 it.wikipedia,Strava,desktop,2026-12-01,3
 it.wikipedia,Strava,desktop,2026-12-02,12
 it.wikipedia,Strava,desktop,2026-12-03,7
@@ -1160,6 +1202,7 @@ it.wikipedia,Strava,desktop,2026-12-24,0
 it.wikipedia,Strava,desktop,2026-12-25,0
 it.wikipedia,Strava,desktop,2026-12-26,1
 it.wikipedia,Strava,desktop,2026-12-27,4
+it.wikipedia,Strava,desktop,2026-12-28,10
 it.wikipedia,Strava,mobile-app,2026-12-01,0
 it.wikipedia,Strava,mobile-app,2026-12-02,0
 it.wikipedia,Strava,mobile-app,2026-12-03,1
@@ -1187,6 +1230,7 @@ it.wikipedia,Strava,mobile-app,2026-12-24,0
 it.wikipedia,Strava,mobile-app,2026-12-25,0
 it.wikipedia,Strava,mobile-app,2026-12-26,0
 it.wikipedia,Strava,mobile-app,2026-12-27,0
+it.wikipedia,Strava,mobile-app,2026-12-28,0
 it.wikipedia,Strava,mobile-web,2026-12-01,1
 it.wikipedia,Strava,mobile-web,2026-12-02,3
 it.wikipedia,Strava,mobile-web,2026-12-03,2
@@ -1214,6 +1258,7 @@ it.wikipedia,Strava,mobile-web,2026-12-24,5
 it.wikipedia,Strava,mobile-web,2026-12-25,4
 it.wikipedia,Strava,mobile-web,2026-12-26,0
 it.wikipedia,Strava,mobile-web,2026-12-27,11
+it.wikipedia,Strava,mobile-web,2026-12-28,5
 vi.wikipedia,Strava,desktop,2026-12-01,1
 vi.wikipedia,Strava,desktop,2026-12-02,0
 vi.wikipedia,Strava,desktop,2026-12-03,1
@@ -1240,6 +1285,7 @@ vi.wikipedia,Strava,desktop,2026-12-24,2
 vi.wikipedia,Strava,desktop,2026-12-25,0
 vi.wikipedia,Strava,desktop,2026-12-26,0
 vi.wikipedia,Strava,desktop,2026-12-27,0
+vi.wikipedia,Strava,desktop,2026-12-28,1
 vi.wikipedia,Strava,mobile-app,2026-12-01,0
 vi.wikipedia,Strava,mobile-app,2026-12-02,0
 vi.wikipedia,Strava,mobile-app,2026-12-03,0
@@ -1266,6 +1312,7 @@ vi.wikipedia,Strava,mobile-app,2026-12-24,0
 vi.wikipedia,Strava,mobile-app,2026-12-25,0
 vi.wikipedia,Strava,mobile-app,2026-12-26,0
 vi.wikipedia,Strava,mobile-app,2026-12-27,0
+vi.wikipedia,Strava,mobile-app,2026-12-28,0
 vi.wikipedia,Strava,mobile-web,2026-12-01,1
 vi.wikipedia,Strava,mobile-web,2026-12-02,2
 vi.wikipedia,Strava,mobile-web,2026-12-03,0
@@ -1292,3 +1339,4 @@ vi.wikipedia,Strava,mobile-web,2026-12-24,4
 vi.wikipedia,Strava,mobile-web,2026-12-25,0
 vi.wikipedia,Strava,mobile-web,2026-12-26,0
 vi.wikipedia,Strava,mobile-web,2026-12-27,1
+vi.wikipedia,Strava,mobile-web,2026-12-28,0
